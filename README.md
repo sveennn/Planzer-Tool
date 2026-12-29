@@ -18,6 +18,14 @@ Wenn eine Rückfrage zu einer Lieferung eingeht, kann der Versand die Fotos der 
 
 Der erste Scan verbindet die Fotos mit dem Auftrag. Die QR-Scans bei der Abholung halten fest, welche Paletten tatsächlich übergeben wurden.
 
+### Testlauf am Handscanner
+
+Die Aufnahme zeigt eine Testunterschrift, die Standortauswahl und die Bestätigung der Übermittlung auf dem Handscanner.
+
+<a href="medien/uebergabe-testlauf.mp4"><img src="bilder/uebergabe-testlauf.jpg" width="250" alt="Vorschaubild des Testvideos zur Übergabe auf dem Handscanner"></a>
+
+[Testvideo öffnen (MP4, 44 Sekunden)](medien/uebergabe-testlauf.mp4)
+
 ### Aufträge am Desktop prüfen
 
 Über **Auftrag suchen** lässt sich ein Vorgang anhand der Auftrags- oder Trackingnummer finden. Die Trefferliste steht links, die Dokumentation des gewählten Auftrags rechts.
@@ -51,4 +59,4 @@ Power Fx habe ich mir in mehreren Projekten selbst beigebracht. Viele Formeln sc
 
 ## Projektstand
 
-Das Repository dokumentiert die beiden Power Apps. Die Browseraufnahmen zeigen leere Formulare und Ansichten mit verdeckten Versand- und Kontodaten. Zwei Aufnahmen vom Handscanner dienten als Grundlage für die Beschreibung der Fotodokumentation, des Scans und der Standortauswahl.
+Das Repository dokumentiert die beiden Power Apps. Die Browseraufnahmen zeigen leere Formulare und Ansichten mit verdeckten Versand- und Kontodaten.
