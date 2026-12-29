@@ -59,6 +59,10 @@ Die bebilderte Anleitung lässt sich mit den Pfeilen schrittweise durchgehen. Di
 
 <img src="bilder/hilfe.jpg" width="680" alt="Hilfeformular mit Betreff, Nachricht und Senden">
 
+## Entwicklung mit Power Fx und Copilot
+
+Beim Entwickeln des Planzer-Tools habe ich Microsoft Copilot als KI-Assistenten eingesetzt und mir parallel Power Fx selbst beigebracht. Durch mehrere Projekte und viel eigenes Programmieren schreibe ich heute viele Formeln selbst. Copilot nutze ich gezielt, wenn ich bei einer Umsetzung feststecke oder eine Power-Fx-Funktion noch nicht kenne.
+
 ---
 
 Diese Projektübersicht zeigt die Bedienung der beiden Power Apps. Die mobilen Ansichten wurden im Browser ohne aktive Kamera aufgenommen. Sendungsnummern, Etikettendaten, Kontokennung und Kontaktadresse sind verdeckt. Das Repository enthält keine App-Exporte oder Zugangsdaten.
